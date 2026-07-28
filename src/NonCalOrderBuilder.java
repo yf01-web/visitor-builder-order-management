@@ -1,0 +1,53 @@
+package src;
+import javax.swing.*;
+import java.awt.*;
+
+/**
+ * Concrete Builder responsible for creating
+ * the user interface for non-California orders.
+ */
+public class NonCalOrderBuilder extends UIBuilder {
+
+    private JTextField txtOrderAmount = new JTextField(10);
+    private JLabel lblOrderAmount = new JLabel("Order Amount:");
+
+    /**
+     * Builds the panel used to enter
+     * non-California order information.
+     */
+    @Override
+    public void createUIOrderPanel() {
+        orderPanel = new JPanel();
+
+        GridBagLayout gridbag = new GridBagLayout();
+        orderPanel.setLayout(gridbag);
+        GridBagConstraints gbc = new GridBagConstraints();
+
+        gbc.anchor = GridBagConstraints.EAST;
+        gbc.gridx = 0;
+        gbc.gridy = 0;
+        gridbag.setConstraints(lblOrderAmount, gbc);
+        gbc.anchor = GridBagConstraints.WEST;
+        gbc.gridx = 1;
+        gbc.gridy = 0;
+        gridbag.setConstraints(txtOrderAmount, gbc);
+
+        txtOrderAmount.setText("0.0");
+
+        orderPanel.add(lblOrderAmount);
+        orderPanel.add(txtOrderAmount);
+    }
+
+    /**
+     * Returns the order amount entered
+     * by the user.
+     */
+    @Override
+    public String getOrderAmount() {
+        return txtOrderAmount.getText();
+    }
+
+    public void setOrderAmount(String orderAmount) {
+        txtOrderAmount.setText(orderAmount);
+    }
+}
