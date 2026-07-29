@@ -1,10 +1,10 @@
 package src.controller;
 
 import src.AllOrders;
-import src.OrderManager;
 import src.builder.*;
 import src.factory.BuilderFactory;
 import src.model.*;
+import src.view.OrderManager;
 import src.visitor.OrderVisitor;
 import java.awt.*;
 import java.awt.event.ActionListener;

@@ -1,7 +1,7 @@
 package src.factory;
 
-import src.OrderManager;
 import src.builder.*;
+import src.view.OrderManager;
 
 public class BuilderFactory {
   public UIBuilder getUIBuilder(String str) {

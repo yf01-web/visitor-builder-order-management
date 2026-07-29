@@ -1,8 +1,7 @@
-package src;
+package src.view;
 import java.awt.*;
 import java.awt.event.*;
 import javax.swing.*;
-//import com.sun.java.swing.plaf.windows.*;
 
 import src.controller.ButtonHandler;
 import src.model.Order;
