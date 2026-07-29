@@ -1,5 +1,6 @@
 package src;
 import java.util.Vector;
+import src.model.Order;
 
 /**
  * Stores and manages all created orders.

@@ -1,12 +1,17 @@
 package src;
 
+import src.model.CaliforniaOrder;
+import src.model.CanadianOrder;
+import src.model.NonCaliforniaOrder;
+import src.model.OverseasOrder;
+
 /**
  * Concrete Visitor responsible for calculating
  * the final amount of each order according to
  * its specific business rules.
  */
 
-class OrderVisitor implements VisitorInterface {
+public class OrderVisitor implements VisitorInterface {
   public OrderVisitor() {
   }
 

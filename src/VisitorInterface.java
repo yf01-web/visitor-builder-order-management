@@ -1,5 +1,10 @@
 package src;
 
+import src.model.CaliforniaOrder;
+import src.model.CanadianOrder;
+import src.model.NonCaliforniaOrder;
+import src.model.OverseasOrder;
+
 /**
  * Defines the operations that can be performed
  * on each concrete type of order.
