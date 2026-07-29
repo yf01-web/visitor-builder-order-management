@@ -1,4 +1,4 @@
-package src;
+package src.visitor;
 
 import src.model.CaliforniaOrder;
 import src.model.CanadianOrder;

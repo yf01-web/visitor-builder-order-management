@@ -1,6 +1,6 @@
 package src.model;
 
-import src.OrderVisitor;
+import src.visitor.OrderVisitor;
 
 /**
  * Defines the contract for all order types in the system.

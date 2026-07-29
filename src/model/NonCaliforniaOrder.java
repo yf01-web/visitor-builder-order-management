@@ -1,6 +1,6 @@
 package src.model;
 
-import src.OrderVisitor;
+import src.visitor.OrderVisitor;
 
 /**
  * Represents an order placed outside California.

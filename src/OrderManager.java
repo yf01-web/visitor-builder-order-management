@@ -15,6 +15,7 @@ import src.model.CanadianOrder;
 import src.model.NonCaliforniaOrder;
 import src.model.Order;
 import src.model.OverseasOrder;
+import src.visitor.OrderVisitor;
 
 public class OrderManager extends JFrame {
   public static final String GET_TOTAL = "Get Total";
