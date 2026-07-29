@@ -3,10 +3,18 @@ package src.model;
 import src.visitor.OrderVisitor;
 
 /**
- * Represents an order placed in Canada.
+ * 
+ * Order Management System
  *
- * Stores the order information and delegates
- * the total amount calculation to a Visitor.
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * Represents an order placed in Canada.
+ * This order follows the corresponding pricing rules
+ * and supports Visitor operations.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
  */
 
 public class CanadianOrder implements Order {

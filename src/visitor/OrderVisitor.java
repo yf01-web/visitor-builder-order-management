@@ -6,9 +6,20 @@ import src.model.NonCaliforniaOrder;
 import src.model.OverseasOrder;
 
 /**
- * Concrete Visitor responsible for calculating
- * the final amount of each order according to
- * its specific business rules.
+ * 
+ * Order Management System
+ *
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * Implements the Visitor pattern to calculate
+ * the total value of each concrete order type.
+ *
+ * Different calculations are performed depending
+ * on the order implementation.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
  */
 
 public class OrderVisitor implements VisitorInterface {

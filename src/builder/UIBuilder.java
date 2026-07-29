@@ -2,9 +2,20 @@ package src.builder;
 import javax.swing.*;
 
 /**
- * Abstract Builder responsible for defining
- * the structure used to create the user interface
- * for different order types.
+ * 
+ * Order Management System
+ *
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * Defines the Builder interface used to construct
+ * the dynamic user interface for each order type.
+ *
+ * Concrete builders implement this interface to
+ * create their corresponding input panels.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
  */
 
 public abstract class UIBuilder {

@@ -2,10 +2,24 @@ package src.builder;
 import javax.swing.*;
 import java.awt.*;
 
+
 /**
- * Concrete Builder responsible for creating
- * the user interface for non-California orders.
+ * 
+ * Order Management System
+ *
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * Builds the graphical user interface required
+ * to create and edit non-California orders.
+ *
+ * This class is a concrete implementation
+ * of the Builder pattern.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
  */
+
 public class NonCalOrderBuilder extends UIBuilder {
 
     private JTextField txtOrderAmount = new JTextField(10);

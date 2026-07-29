@@ -7,6 +7,24 @@ import src.controller.ButtonHandler;
 import src.model.Order;
 import src.visitor.OrderVisitor;
 
+/**
+ * 
+ * Order Management System
+ *
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * OrderManager is the main graphical user interface of the application.
+ * It allows users to create, edit, delete and manage different types of
+ * orders through a dynamic interface built using the Builder pattern.
+ *
+ * This class coordinates the interaction between the user interface,
+ * the controller and the business logic.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
+ */
+
 
 public class OrderManager extends JFrame {
   public static final String GET_TOTAL = "Get Total";

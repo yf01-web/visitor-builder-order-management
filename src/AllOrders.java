@@ -3,10 +3,20 @@ import java.util.Vector;
 import src.model.Order;
 
 /**
- * Stores and manages all created orders.
+ * 
+ * Order Management System
  *
- * Provides operations to add, remove
- * and calculate the accumulated total.
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * Stores and manages the collection of orders
+ * created during the execution of the application.
+ *
+ * This class provides basic operations to add,
+ * retrieve and remove orders from memory.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
  */
 
 public class AllOrders {

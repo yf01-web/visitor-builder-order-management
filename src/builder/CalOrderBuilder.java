@@ -3,9 +3,22 @@ import javax.swing.*;
 import java.awt.*;
 
 /**
- * Concrete Builder that creates the user
- * interface for California orders.
+ * 
+ * Order Management System
+ *
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * Builds the graphical user interface required
+ * to create and edit California orders.
+ *
+ * This class is a concrete implementation
+ * of the Builder pattern.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
  */
+
 public class CalOrderBuilder extends UIBuilder{
 
     private JLabel lblOrderAmount = new JLabel("Order Amount:");

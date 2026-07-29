@@ -6,11 +6,19 @@ import src.model.NonCaliforniaOrder;
 import src.model.OverseasOrder;
 
 /**
- * Defines the operations that can be performed
- * on each concrete type of order.
+ * 
+ * Order Management System
  *
- * Implementations of this interface represent
- * visitors in the Visitor design pattern.
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * Declares the visit operations supported by
+ * each concrete order type.
+ *
+ * This interface defines the Visitor pattern contract.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
  */
 
 public interface VisitorInterface {

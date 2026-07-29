@@ -3,11 +3,20 @@ package src.model;
 import src.visitor.OrderVisitor;
 
 /**
- * Defines the contract for all order types in the system.
+ * 
+ * Order Management System
  *
- * Every order must be able to accept a Visitor and provide
- * its calculated total amount.
+ * Course Project:
+ * Software Architecture and Design Patterns
+ * 
+ * Defines the common behavior for all order types.
+ * Every concrete order must implement this interface
+ * and provide support for the Visitor pattern.
+ *
+ * @author Yeison Alexander Farfan Peralta
+ * @author Sebastian Felipe Rojas French
  */
+
 public interface Order {
   public void accept(OrderVisitor v);
   public double getTotalAmount();
