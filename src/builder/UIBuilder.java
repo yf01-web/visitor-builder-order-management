@@ -1,4 +1,4 @@
-package src;
+package src.builder;
 import javax.swing.*;
 
 /**

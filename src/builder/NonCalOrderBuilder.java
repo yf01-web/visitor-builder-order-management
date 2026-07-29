@@ -1,19 +1,19 @@
-package src;
+package src.builder;
 import javax.swing.*;
 import java.awt.*;
 
 /**
  * Concrete Builder responsible for creating
- * the user interface for Canadian orders.
+ * the user interface for non-California orders.
  */
-public class CanOrderBuilder extends UIBuilder {
+public class NonCalOrderBuilder extends UIBuilder {
 
-    private JLabel lblOrderAmount = new JLabel("Order Amount:");
     private JTextField txtOrderAmount = new JTextField(10);
+    private JLabel lblOrderAmount = new JLabel("Order Amount:");
 
     /**
      * Builds the panel used to enter
-     * Canadian order information.
+     * non-California order information.
      */
     @Override
     public void createUIOrderPanel() {
@@ -37,6 +37,7 @@ public class CanOrderBuilder extends UIBuilder {
         orderPanel.add(lblOrderAmount);
         orderPanel.add(txtOrderAmount);
     }
+
     /**
      * Returns the order amount entered
      * by the user.
