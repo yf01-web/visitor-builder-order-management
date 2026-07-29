@@ -212,9 +212,8 @@ public class OrderManager extends JFrame {
         }
                            );
 
-    //frame.pack();
     frame.setLocationRelativeTo(null);
-    frame.setSize(600, 400);
+    frame.setSize(700, 400);
     frame.setVisible(true);
   }
 
